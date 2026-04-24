@@ -1,0 +1,5 @@
+walk
+work
+study
+ dance
+nothing
